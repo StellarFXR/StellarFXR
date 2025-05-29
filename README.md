@@ -91,8 +91,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 Having trouble? Reach out to us:
 
 - Submit an issue on GitHub
-- Join our [Discord community](https://discord.gg/stellarfxr)
-- Email us at support@stellarfxr.io
+- Telegram: [https://t.me/StellarFXR](https://t.me/+WkWO3kNnA-1mYzVk)
+- Email us at [contact@nexacore.org](mailto:nexacore.org@gmail.com)
+## 📧 Contact
 
 ---
 
