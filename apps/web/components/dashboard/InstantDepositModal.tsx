@@ -47,7 +47,7 @@ const InstantModalDeposit: React.FC<InstantDepositModalType> = ({
             id='deposit-modal-title'
             className='text-lg font-semibold text-center mb-3 md:mb-6'
           >
-            STELLAR FXR - Deposit
+            StellarFXR - Deposit
           </h3>
 
           <div className='p-6 rounded-lg mb-3 md:mb-6 flex items-center justify-center'>

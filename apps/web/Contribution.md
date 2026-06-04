@@ -68,7 +68,7 @@ Ensure you have the following installed:
    ```
 3. Add the upstream repository:
    ```sh
-   git remote add upstream https://github.com/StellarFXR-Org/StellarFXR-web.git
+   git remote add upstream https://github.com/StellarFXR/StellarFXR-web.git
    ```
 
 ### Install Dependencies

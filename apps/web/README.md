@@ -80,7 +80,7 @@ StellarFXR prioritizes the security of user funds and data:
 
 ## 🤝 Contributing
 
-We welcome contributions from the community! Please read our [Contributing Guidelines](https://github.com/StellarFXR-Org/StellarFXR-web/blob/main/Contribution.md) before submitting pull requests.
+We welcome contributions from the community! Please read our [Contributing Guidelines](Contribution.md) before submitting pull requests.
 
 ## 📝 License
 
@@ -92,7 +92,7 @@ Having trouble? Reach out to us:
 
 - Submit an issue on GitHub
 - Telegram: [https://t.me/StellarFXR](https://t.me/+WkWO3kNnA-1mYzVk)
-- Email us at [contact@nexacore.org](mailto:nexacore.org@gmail.com)
+- Email us at [support@stellarfxr.io](mailto:support@stellarfxr.io)
 
 ## 📧 Contact
 
